@@ -22,7 +22,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 640,
+        "precio": 630,
         "peso": 8.3,
         "stock": true,
         "codigo": "CAD001-PL55x8"
@@ -55,7 +55,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 250,
+        "precio": 240,
         "peso": 3.2,
         "stock": false,
         "codigo": "CAD001-PL45x4"
@@ -77,7 +77,7 @@
         "largo": 50,
         "ancho": 4,
         "talla": null,
-        "precio": 280,
+        "precio": 270,
         "peso": 3.6,
         "stock": false,
         "codigo": "CAD001-PL50x4"
@@ -132,7 +132,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 22240,
+        "precio": 22250,
         "peso": 7.5,
         "stock": true,
         "codigo": "CAD001-OR50x8"
@@ -154,7 +154,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 35780,
+        "precio": 35790,
         "peso": 8.6,
         "stock": true,
         "codigo": "CAD001-OR55x8"
@@ -176,7 +176,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 28290,
+        "precio": 28300,
         "peso": 6.8,
         "stock": true,
         "codigo": "CAD001-OR45x8"
@@ -198,7 +198,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 32450,
+        "precio": 32460,
         "peso": 7.8,
         "stock": true,
         "codigo": "CAD001-OR50x8"
@@ -239,7 +239,7 @@
         "largo": 55,
         "ancho": 6,
         "talla": null,
-        "precio": 490,
+        "precio": 480,
         "peso": 6.3,
         "stock": true,
         "codigo": "CAD002-PL55x6"
@@ -250,7 +250,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 670,
+        "precio": 660,
         "peso": 8.7,
         "stock": true,
         "codigo": "CAD002-PL55x8"
@@ -272,7 +272,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 600,
+        "precio": 590,
         "peso": 7.8,
         "stock": true,
         "codigo": "CAD002-PL50x8"
@@ -283,7 +283,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 550,
+        "precio": 540,
         "peso": 7.1,
         "stock": true,
         "codigo": "CAD002-PL60x6"
@@ -316,7 +316,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 24910,
+        "precio": 24920,
         "peso": 8.4,
         "stock": true,
         "codigo": "CAD002-OR55x8"
@@ -349,7 +349,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 21350,
+        "precio": 21360,
         "peso": 7.2,
         "stock": true,
         "codigo": "CAD002-OR60x6"
@@ -371,7 +371,7 @@
         "largo": 55,
         "ancho": 6,
         "talla": null,
-        "precio": 27040,
+        "precio": 27050,
         "peso": 6.5,
         "stock": false,
         "codigo": "CAD002-OR55x6"
@@ -382,7 +382,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 34530,
+        "precio": 34540,
         "peso": 8.3,
         "stock": true,
         "codigo": "CAD002-OR55x8"
@@ -404,7 +404,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 32870,
+        "precio": 32880,
         "peso": 7.9,
         "stock": true,
         "codigo": "CAD002-OR50x8"
@@ -426,7 +426,7 @@
         "largo": 60,
         "ancho": 8,
         "talla": null,
-        "precio": 39110,
+        "precio": 39120,
         "peso": 9.4,
         "stock": false,
         "codigo": "CAD002-OR60x8"
@@ -456,7 +456,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 640,
+        "precio": 630,
         "peso": 8.3,
         "stock": false,
         "codigo": "CAD003-PL55x8"
@@ -467,7 +467,7 @@
         "largo": 55,
         "ancho": 6,
         "talla": null,
-        "precio": 490,
+        "precio": 480,
         "peso": 6.3,
         "stock": true,
         "codigo": "CAD003-PL55x6"
@@ -478,7 +478,7 @@
         "largo": 60,
         "ancho": 8,
         "talla": null,
-        "precio": 720,
+        "precio": 710,
         "peso": 9.3,
         "stock": true,
         "codigo": "CAD003-PL60x8"
@@ -500,7 +500,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 610,
+        "precio": 600,
         "peso": 7.9,
         "stock": false,
         "codigo": "CAD003-PL50x8"
@@ -511,7 +511,7 @@
         "largo": 50,
         "ancho": 6,
         "talla": null,
-        "precio": 450,
+        "precio": 440,
         "peso": 5.8,
         "stock": false,
         "codigo": "CAD003-PL50x6"
@@ -544,7 +544,7 @@
         "largo": 60,
         "ancho": 8,
         "talla": null,
-        "precio": 28470,
+        "precio": 28480,
         "peso": 9.6,
         "stock": false,
         "codigo": "CAD003-OR60x8"
@@ -555,7 +555,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 21350,
+        "precio": 21360,
         "peso": 7.2,
         "stock": true,
         "codigo": "CAD003-OR60x6"
@@ -588,7 +588,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 36610,
+        "precio": 36620,
         "peso": 8.8,
         "stock": true,
         "codigo": "CAD003-OR55x8"
@@ -610,7 +610,7 @@
         "largo": 60,
         "ancho": 8,
         "talla": null,
-        "precio": 38280,
+        "precio": 38290,
         "peso": 9.2,
         "stock": true,
         "codigo": "CAD003-OR60x8"
@@ -632,7 +632,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 31620,
+        "precio": 31630,
         "peso": 7.6,
         "stock": true,
         "codigo": "CAD003-OR50x8"
@@ -684,7 +684,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 640,
+        "precio": 630,
         "peso": 8.3,
         "stock": false,
         "codigo": "CAD004-PL55x8"
@@ -695,7 +695,7 @@
         "largo": 45,
         "ancho": 6,
         "talla": null,
-        "precio": 390,
+        "precio": 380,
         "peso": 5.0,
         "stock": true,
         "codigo": "CAD004-PL45x6"
@@ -772,7 +772,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 21350,
+        "precio": 21360,
         "peso": 7.2,
         "stock": false,
         "codigo": "CAD004-OR45x8"
@@ -794,7 +794,7 @@
         "largo": 60,
         "ancho": 8,
         "talla": null,
-        "precio": 28470,
+        "precio": 28480,
         "peso": 9.6,
         "stock": true,
         "codigo": "CAD004-OR60x8"
@@ -816,7 +816,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 36610,
+        "precio": 36620,
         "peso": 8.8,
         "stock": false,
         "codigo": "CAD004-OR55x8"
@@ -838,7 +838,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 28290,
+        "precio": 28300,
         "peso": 6.8,
         "stock": true,
         "codigo": "CAD004-OR45x8"
@@ -849,7 +849,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 29540,
+        "precio": 29550,
         "peso": 7.1,
         "stock": true,
         "codigo": "CAD004-OR60x6"
@@ -860,7 +860,7 @@
         "largo": 60,
         "ancho": 8,
         "talla": null,
-        "precio": 38690,
+        "precio": 38700,
         "peso": 9.3,
         "stock": true,
         "codigo": "CAD004-OR60x8"
@@ -890,7 +890,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 290,
+        "precio": 280,
         "peso": 3.7,
         "stock": true,
         "codigo": "CAD005-PL45x4"
@@ -923,7 +923,7 @@
         "largo": 60,
         "ancho": 8,
         "talla": null,
-        "precio": 720,
+        "precio": 710,
         "peso": 9.3,
         "stock": true,
         "codigo": "CAD005-PL60x8"
@@ -945,7 +945,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 600,
+        "precio": 590,
         "peso": 7.8,
         "stock": true,
         "codigo": "CAD005-PL50x8"
@@ -967,7 +967,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 21350,
+        "precio": 21360,
         "peso": 7.2,
         "stock": false,
         "codigo": "CAD005-OR45x8"
@@ -1011,7 +1011,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 24020,
+        "precio": 24030,
         "peso": 8.1,
         "stock": true,
         "codigo": "CAD005-OR50x8"
@@ -1022,7 +1022,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 14560,
+        "precio": 14570,
         "peso": 3.5,
         "stock": true,
         "codigo": "CAD005-OR45x4"
@@ -1033,7 +1033,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 29540,
+        "precio": 29550,
         "peso": 7.1,
         "stock": true,
         "codigo": "CAD005-OR45x8"
@@ -1055,7 +1055,7 @@
         "largo": 60,
         "ancho": 8,
         "talla": null,
-        "precio": 39940,
+        "precio": 39950,
         "peso": 9.6,
         "stock": true,
         "codigo": "CAD005-OR60x8"
@@ -1077,7 +1077,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 31620,
+        "precio": 31630,
         "peso": 7.6,
         "stock": true,
         "codigo": "CAD005-OR50x8"
@@ -1107,7 +1107,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 660,
+        "precio": 650,
         "peso": 8.5,
         "stock": true,
         "codigo": "CAD006-PL55x8"
@@ -1118,7 +1118,7 @@
         "largo": 55,
         "ancho": 4,
         "talla": null,
-        "precio": 350,
+        "precio": 340,
         "peso": 4.5,
         "stock": true,
         "codigo": "CAD006-PL55x4"
@@ -1140,7 +1140,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 290,
+        "precio": 280,
         "peso": 3.7,
         "stock": true,
         "codigo": "CAD006-PL45x4"
@@ -1151,7 +1151,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 600,
+        "precio": 590,
         "peso": 7.8,
         "stock": true,
         "codigo": "CAD006-PL50x8"
@@ -1184,7 +1184,7 @@
         "largo": 55,
         "ancho": 4,
         "talla": null,
-        "precio": 12750,
+        "precio": 12760,
         "peso": 4.3,
         "stock": true,
         "codigo": "CAD006-OR55x4"
@@ -1239,7 +1239,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 35780,
+        "precio": 35790,
         "peso": 8.6,
         "stock": false,
         "codigo": "CAD006-OR55x8"
@@ -1261,7 +1261,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 28290,
+        "precio": 28300,
         "peso": 6.8,
         "stock": true,
         "codigo": "CAD006-OR45x8"
@@ -1272,7 +1272,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 13310,
+        "precio": 13320,
         "peso": 3.2,
         "stock": true,
         "codigo": "CAD006-OR45x4"
@@ -1283,7 +1283,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 32450,
+        "precio": 32460,
         "peso": 7.8,
         "stock": true,
         "codigo": "CAD006-OR50x8"
@@ -1335,7 +1335,7 @@
         "largo": 50,
         "ancho": 6,
         "talla": null,
-        "precio": 440,
+        "precio": 430,
         "peso": 5.7,
         "stock": false,
         "codigo": "CAD007-PL50x6"
@@ -1346,7 +1346,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 290,
+        "precio": 280,
         "peso": 3.7,
         "stock": true,
         "codigo": "CAD007-PL45x4"
@@ -1368,7 +1368,7 @@
         "largo": 60,
         "ancho": 4,
         "talla": null,
-        "precio": 380,
+        "precio": 370,
         "peso": 4.9,
         "stock": false,
         "codigo": "CAD007-PL60x4"
@@ -1456,7 +1456,7 @@
         "largo": 50,
         "ancho": 4,
         "talla": null,
-        "precio": 16640,
+        "precio": 16650,
         "peso": 4.0,
         "stock": false,
         "codigo": "CAD007-OR50x4"
@@ -1467,7 +1467,7 @@
         "largo": 50,
         "ancho": 6,
         "talla": null,
-        "precio": 24960,
+        "precio": 24970,
         "peso": 6.0,
         "stock": true,
         "codigo": "CAD007-OR50x6"
@@ -1478,7 +1478,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 15390,
+        "precio": 15400,
         "peso": 3.7,
         "stock": true,
         "codigo": "CAD007-OR45x4"
@@ -1511,7 +1511,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 29120,
+        "precio": 29130,
         "peso": 7.0,
         "stock": true,
         "codigo": "CAD007-OR60x6"
@@ -1541,7 +1541,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 550,
+        "precio": 540,
         "peso": 7.1,
         "stock": false,
         "codigo": "PUL008-PL45x8"
@@ -1563,7 +1563,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 600,
+        "precio": 590,
         "peso": 7.8,
         "stock": true,
         "codigo": "PUL008-PL50x8"
@@ -1574,7 +1574,7 @@
         "largo": 50,
         "ancho": 4,
         "talla": null,
-        "precio": 310,
+        "precio": 300,
         "peso": 4.0,
         "stock": true,
         "codigo": "PUL008-PL50x4"
@@ -1585,7 +1585,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 680,
+        "precio": 670,
         "peso": 8.8,
         "stock": true,
         "codigo": "PUL008-PL55x8"
@@ -1596,7 +1596,7 @@
         "largo": 55,
         "ancho": 4,
         "talla": null,
-        "precio": 350,
+        "precio": 340,
         "peso": 4.5,
         "stock": true,
         "codigo": "PUL008-PL55x4"
@@ -1607,7 +1607,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 20460,
+        "precio": 20470,
         "peso": 6.9,
         "stock": false,
         "codigo": "PUL008-OR45x8"
@@ -1651,7 +1651,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 25800,
+        "precio": 25810,
         "peso": 8.7,
         "stock": true,
         "codigo": "PUL008-OR55x8"
@@ -1673,7 +1673,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 28290,
+        "precio": 28300,
         "peso": 6.8,
         "stock": true,
         "codigo": "PUL008-OR45x8"
@@ -1695,7 +1695,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 32870,
+        "precio": 32880,
         "peso": 7.9,
         "stock": true,
         "codigo": "PUL008-OR50x8"
@@ -1717,7 +1717,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 34950,
+        "precio": 34960,
         "peso": 8.4,
         "stock": true,
         "codigo": "PUL008-OR55x8"
@@ -1769,7 +1769,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 520,
+        "precio": 510,
         "peso": 6.7,
         "stock": false,
         "codigo": "PUL009-PL60x6"
@@ -1791,7 +1791,7 @@
         "largo": 50,
         "ancho": 6,
         "talla": null,
-        "precio": 450,
+        "precio": 440,
         "peso": 5.8,
         "stock": true,
         "codigo": "PUL009-PL50x6"
@@ -1813,7 +1813,7 @@
         "largo": 55,
         "ancho": 6,
         "talla": null,
-        "precio": 480,
+        "precio": 470,
         "peso": 6.2,
         "stock": true,
         "codigo": "PUL009-PL55x6"
@@ -1824,7 +1824,7 @@
         "largo": 60,
         "ancho": 4,
         "talla": null,
-        "precio": 14530,
+        "precio": 14540,
         "peso": 4.9,
         "stock": true,
         "codigo": "PUL009-OR60x4"
@@ -1857,7 +1857,7 @@
         "largo": 50,
         "ancho": 6,
         "talla": null,
-        "precio": 16900,
+        "precio": 16910,
         "peso": 5.7,
         "stock": true,
         "codigo": "PUL009-OR50x6"
@@ -2030,7 +2030,7 @@
         "largo": 60,
         "ancho": 4,
         "talla": null,
-        "precio": 350,
+        "precio": 340,
         "peso": 4.5,
         "stock": true,
         "codigo": "PUL010-PL60x4"
@@ -2063,7 +2063,7 @@
         "largo": 50,
         "ancho": 6,
         "talla": null,
-        "precio": 16900,
+        "precio": 16910,
         "peso": 5.7,
         "stock": true,
         "codigo": "PUL010-OR50x6"
@@ -2107,7 +2107,7 @@
         "largo": 45,
         "ancho": 6,
         "talla": null,
-        "precio": 22050,
+        "precio": 22060,
         "peso": 5.3,
         "stock": true,
         "codigo": "PUL010-OR45x6"
@@ -2140,7 +2140,7 @@
         "largo": 50,
         "ancho": 4,
         "talla": null,
-        "precio": 16640,
+        "precio": 16650,
         "peso": 4.0,
         "stock": false,
         "codigo": "PUL010-OR50x4"
@@ -2151,7 +2151,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 30370,
+        "precio": 30380,
         "peso": 7.3,
         "stock": true,
         "codigo": "PUL010-OR60x6"
@@ -2192,7 +2192,7 @@
         "largo": 55,
         "ancho": 6,
         "talla": null,
-        "precio": 520,
+        "precio": 510,
         "peso": 6.7,
         "stock": true,
         "codigo": "ROS011-PL55x6"
@@ -2203,7 +2203,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 640,
+        "precio": 630,
         "peso": 8.3,
         "stock": true,
         "codigo": "ROS011-PL55x8"
@@ -2269,7 +2269,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 24910,
+        "precio": 24920,
         "peso": 8.4,
         "stock": false,
         "codigo": "ROS011-OR55x8"
@@ -2335,7 +2335,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 34530,
+        "precio": 34540,
         "peso": 8.3,
         "stock": true,
         "codigo": "ROS011-OR55x8"
@@ -2346,7 +2346,7 @@
         "largo": 45,
         "ancho": 6,
         "talla": null,
-        "precio": 22050,
+        "precio": 22060,
         "peso": 5.3,
         "stock": true,
         "codigo": "ROS011-OR45x6"
@@ -2357,7 +2357,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 28290,
+        "precio": 28300,
         "peso": 6.8,
         "stock": true,
         "codigo": "ROS011-OR45x8"
@@ -2368,7 +2368,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 28290,
+        "precio": 28300,
         "peso": 6.8,
         "stock": true,
         "codigo": "ROS011-OR60x6"
@@ -2379,7 +2379,7 @@
         "largo": 60,
         "ancho": 8,
         "talla": null,
-        "precio": 37860,
+        "precio": 37870,
         "peso": 9.1,
         "stock": true,
         "codigo": "ROS011-OR60x8"
@@ -2431,7 +2431,7 @@
         "largo": 45,
         "ancho": 6,
         "talla": null,
-        "precio": 420,
+        "precio": 410,
         "peso": 5.4,
         "stock": false,
         "codigo": "ROS012-PL45x6"
@@ -2464,7 +2464,7 @@
         "largo": 50,
         "ancho": 4,
         "talla": null,
-        "precio": 310,
+        "precio": 300,
         "peso": 4.0,
         "stock": true,
         "codigo": "ROS012-PL50x4"
@@ -2475,7 +2475,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 21350,
+        "precio": 21360,
         "peso": 7.2,
         "stock": true,
         "codigo": "ROS012-OR60x6"
@@ -2486,7 +2486,7 @@
         "largo": 60,
         "ancho": 4,
         "talla": null,
-        "precio": 14530,
+        "precio": 14540,
         "peso": 4.9,
         "stock": true,
         "codigo": "ROS012-OR60x4"
@@ -2541,7 +2541,7 @@
         "largo": 60,
         "ancho": 6,
         "talla": null,
-        "precio": 29540,
+        "precio": 29550,
         "peso": 7.1,
         "stock": true,
         "codigo": "ROS012-OR60x6"
@@ -2552,7 +2552,7 @@
         "largo": 60,
         "ancho": 4,
         "talla": null,
-        "precio": 19550,
+        "precio": 19560,
         "peso": 4.7,
         "stock": true,
         "codigo": "ROS012-OR60x4"
@@ -2596,7 +2596,7 @@
         "largo": 50,
         "ancho": 4,
         "talla": null,
-        "precio": 16640,
+        "precio": 16650,
         "peso": 4.0,
         "stock": false,
         "codigo": "ROS012-OR50x4"
@@ -2626,7 +2626,7 @@
         "largo": 55,
         "ancho": 4,
         "talla": null,
-        "precio": 320,
+        "precio": 310,
         "peso": 4.1,
         "stock": false,
         "codigo": "TOB013-PL55x4"
@@ -2637,7 +2637,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 660,
+        "precio": 650,
         "peso": 8.6,
         "stock": false,
         "codigo": "TOB013-PL55x8"
@@ -2648,7 +2648,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 250,
+        "precio": 240,
         "peso": 3.2,
         "stock": true,
         "codigo": "TOB013-PL45x4"
@@ -2670,7 +2670,7 @@
         "largo": 50,
         "ancho": 4,
         "talla": null,
-        "precio": 280,
+        "precio": 270,
         "peso": 3.6,
         "stock": true,
         "codigo": "TOB013-PL50x4"
@@ -2747,7 +2747,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 23130,
+        "precio": 23140,
         "peso": 7.8,
         "stock": false,
         "codigo": "TOB013-OR50x8"
@@ -2769,7 +2769,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 34950,
+        "precio": 34960,
         "peso": 8.4,
         "stock": true,
         "codigo": "TOB013-OR55x8"
@@ -2813,7 +2813,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 33700,
+        "precio": 33710,
         "peso": 8.1,
         "stock": false,
         "codigo": "TOB013-OR50x8"
@@ -2843,7 +2843,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 590,
+        "precio": 580,
         "peso": 7.6,
         "stock": true,
         "codigo": "TOB014-PL50x8"
@@ -2865,7 +2865,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 550,
+        "precio": 540,
         "peso": 7.1,
         "stock": true,
         "codigo": "TOB014-PL45x8"
@@ -2876,7 +2876,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 290,
+        "precio": 280,
         "peso": 3.7,
         "stock": true,
         "codigo": "TOB014-PL45x4"
@@ -2887,7 +2887,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 650,
+        "precio": 640,
         "peso": 8.4,
         "stock": false,
         "codigo": "TOB014-PL55x8"
@@ -2909,7 +2909,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 22240,
+        "precio": 22250,
         "peso": 7.5,
         "stock": false,
         "codigo": "TOB014-OR50x8"
@@ -2920,7 +2920,7 @@
         "largo": 50,
         "ancho": 4,
         "talla": null,
-        "precio": 11860,
+        "precio": 11870,
         "peso": 4.0,
         "stock": false,
         "codigo": "TOB014-OR50x4"
@@ -2931,7 +2931,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 20460,
+        "precio": 20470,
         "peso": 6.9,
         "stock": true,
         "codigo": "TOB014-OR45x8"
@@ -2942,7 +2942,7 @@
         "largo": 45,
         "ancho": 4,
         "talla": null,
-        "precio": 10080,
+        "precio": 10090,
         "peso": 3.4,
         "stock": false,
         "codigo": "TOB014-OR45x4"
@@ -2953,7 +2953,7 @@
         "largo": 55,
         "ancho": 8,
         "talla": null,
-        "precio": 24910,
+        "precio": 24920,
         "peso": 8.4,
         "stock": true,
         "codigo": "TOB014-OR55x8"
@@ -2964,7 +2964,7 @@
         "largo": 55,
         "ancho": 4,
         "talla": null,
-        "precio": 11860,
+        "precio": 11870,
         "peso": 4.0,
         "stock": true,
         "codigo": "TOB014-OR55x4"
@@ -2975,7 +2975,7 @@
         "largo": 50,
         "ancho": 8,
         "talla": null,
-        "precio": 33280,
+        "precio": 33290,
         "peso": 8.0,
         "stock": true,
         "codigo": "TOB014-OR50x8"
@@ -2986,7 +2986,7 @@
         "largo": 50,
         "ancho": 4,
         "talla": null,
-        "precio": 17470,
+        "precio": 17480,
         "peso": 4.2,
         "stock": true,
         "codigo": "TOB014-OR50x4"
@@ -2997,7 +2997,7 @@
         "largo": 45,
         "ancho": 8,
         "talla": null,
-        "precio": 29540,
+        "precio": 29550,
         "peso": 7.1,
         "stock": true,
         "codigo": "TOB014-OR45x8"
@@ -3030,7 +3030,7 @@
         "largo": 55,
         "ancho": 4,
         "talla": null,
-        "precio": 17470,
+        "precio": 17480,
         "peso": 4.2,
         "stock": false,
         "codigo": "TOB014-OR55x4"
@@ -3104,7 +3104,7 @@
         "largo": null,
         "ancho": null,
         "talla": 11,
-        "precio": 10080,
+        "precio": 10090,
         "peso": 3.4,
         "stock": true,
         "codigo": "ANI015-ORT11"
@@ -3126,7 +3126,7 @@
         "largo": null,
         "ancho": null,
         "talla": 5,
-        "precio": 8300,
+        "precio": 8310,
         "peso": 2.8,
         "stock": false,
         "codigo": "ANI015-ORT5"
@@ -3288,7 +3288,7 @@
         "largo": null,
         "ancho": null,
         "talla": 6,
-        "precio": 8300,
+        "precio": 8310,
         "peso": 2.8,
         "stock": false,
         "codigo": "ANI016-ORT6"
@@ -3299,7 +3299,7 @@
         "largo": null,
         "ancho": null,
         "talla": 8,
-        "precio": 13310,
+        "precio": 13320,
         "peso": 3.2,
         "stock": false,
         "codigo": "ANI016-ORT8"
@@ -3332,7 +3332,7 @@
         "largo": null,
         "ancho": null,
         "talla": 6,
-        "precio": 11230,
+        "precio": 11240,
         "peso": 2.7,
         "stock": true,
         "codigo": "ANI016-ORT6"
@@ -3395,7 +3395,7 @@
         "largo": null,
         "ancho": null,
         "talla": 9,
-        "precio": 250,
+        "precio": 240,
         "peso": 3.2,
         "stock": true,
         "codigo": "ANI017-PLT9"
@@ -3428,7 +3428,7 @@
         "largo": null,
         "ancho": null,
         "talla": 11,
-        "precio": 10080,
+        "precio": 10090,
         "peso": 3.4,
         "stock": true,
         "codigo": "ANI017-ORT11"
@@ -3461,7 +3461,7 @@
         "largo": null,
         "ancho": null,
         "talla": 6,
-        "precio": 11230,
+        "precio": 11240,
         "peso": 2.7,
         "stock": true,
         "codigo": "ANI017-ORT6"
@@ -3669,7 +3669,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 120,
+        "precio": 110,
         "peso": 1.5,
         "stock": true,
         "codigo": "DIJ021-PL"
@@ -3721,7 +3721,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 410,
+        "precio": 400,
         "peso": 5.3,
         "stock": true,
         "codigo": "DIJ022-PL"
@@ -3773,7 +3773,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 150,
+        "precio": 140,
         "peso": 1.9,
         "stock": true,
         "codigo": "DIJ023-PL"
@@ -3847,7 +3847,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 22880,
+        "precio": 22890,
         "peso": 5.5,
         "stock": true,
         "codigo": "ESC024-OR"
@@ -3877,7 +3877,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 410,
+        "precio": 400,
         "peso": 5.3,
         "stock": true,
         "codigo": "ESC025-PL"
@@ -3888,7 +3888,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 10080,
+        "precio": 10090,
         "peso": 3.4,
         "stock": true,
         "codigo": "ESC025-OR"
@@ -3899,7 +3899,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 15390,
+        "precio": 15400,
         "peso": 3.7,
         "stock": true,
         "codigo": "ESC025-OR"
@@ -3929,7 +3929,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 410,
+        "precio": 400,
         "peso": 5.3,
         "stock": true,
         "codigo": "JUE026-PL"
@@ -3951,7 +3951,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 14560,
+        "precio": 14570,
         "peso": 3.5,
         "stock": false,
         "codigo": "JUE026-OR"
@@ -4085,7 +4085,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 350,
+        "precio": 340,
         "peso": 4.5,
         "stock": true,
         "codigo": "PER029-PL"
@@ -4107,7 +4107,7 @@
         "largo": null,
         "ancho": null,
         "talla": null,
-        "precio": 11230,
+        "precio": 11240,
         "peso": 2.7,
         "stock": true,
         "codigo": "PER029-OR"
